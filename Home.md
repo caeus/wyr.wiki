@@ -26,7 +26,7 @@ export const logger$ = Symbol('logger');
 export const config$ = Symbol('config');
 export const repo$ = Symbol('repo');
 
-declare global {
+declare "wyr" {
   interface Components {
     [logger$]: Console;
     [config$]: { url: string };
@@ -87,7 +87,7 @@ If a dependency is missing or cyclic, TypeScript surfaces a descriptive error be
 Need a standalone registry with concrete values? Use the new `snapshot` helper (v0.2+):
 
 ```ts
-const auditRegistry = await registry.snapshot([logger$, config$]);
+const auditRegistry = await registry.snapshot(logger$, config$);
 ```
 
 `snapshot` resolves the specified keys, binds them as plain values in a fresh registry, and strips all dependency edges—handy for tests or sandboxing.
