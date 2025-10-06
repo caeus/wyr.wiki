@@ -100,5 +100,6 @@ const auditRegistry = await registry.snapshot([logger$, config$]);
 - Explore `wireRecord` / `wireTuple` for batching.
 - Keep registries pure: no mutation, no singletons, no surprises.
 - Read the [[Architecture]] overview for a peek under the hood.
+- See [[Compile-Time-Errors]] to preview the diagnostics you get for free.
 
 Happy wiring!
